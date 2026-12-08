@@ -1,0 +1,6 @@
+<!-- 列表页 http://www.bspider.top/gushiwen/ts/ 真实节点（前3首） -->
+<div class="typecont">
+                <div class="bookMl"><strong>五言绝句</strong></div>
+                <span><a href="/gushiwen/ts/shiwenv_45c396367f59" target="_blank">行宫</a>(元稹)</span>
+                <span><a href="/gushiwen/ts/shiwenv_c90ff9ea5a71" target="_blank">登鹳雀楼</a>(王之涣)</span>
+                <span><a href="/gushiwen

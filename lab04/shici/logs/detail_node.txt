@@ -1,0 +1,7 @@
+<!-- 详情页 http://www.bspider.top/gushiwen/ts/shiwenv_45c396367f59 真实节点 -->
+<div class="contson" id="contson45c396367f59">
+寥落古行宫，宫花寂寞红。<br>白头宫女在，闲坐说玄宗。
+</div>
+</div>
+<div class="tool">
+<div class="shoucang"><img id="likeImg20788" name="0" onload="selectLike(20788)" onclick="changeLike(20788,'F9BA77A063950

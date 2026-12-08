@@ -1,0 +1,42 @@
+lab04/
+├── images/
+│   ├── 01-project-tree.png
+│   ├── 02-notebook-csv-json.png
+│   ├── 03-notebook-db-check.png
+│   ├── 04-items.png
+│   ├── 05-tangshi-final.png
+│   ├── 06-settings-db.png
+│   ├── 07-pipelines.png
+│   ├── 08-phase1-output.png
+│   ├── 09-phase2-log.png
+│   ├── 10-phase4-log.png
+│   ├── 11-csv.png
+│   ├── 12-json.png
+│   ├── 13-list-node.png
+│   └── 14-detail-node.png
+├── shici/
+│   ├── data/
+│   │   ├── tangshi_detail.json
+│   │   ├── tangshi_list.csv
+│   │   └── tangshi_mysql.json
+│   ├── logs/
+│   │   ├── detail_node.txt
+│   │   ├── list_node.txt
+│   │   ├── phase1.log
+│   │   ├── phase1_stdout.txt
+│   │   ├── phase2.log
+│   │   ├── phase3.log
+│   │   ├── phase4.log
+│   │   └── project_tree.txt
+│   ├── shici/
+│   │   ├── spiders/
+│   │   │   ├── __init__.py
+│   │   │   └── tangshi.py
+│   │   ├── __init__.py
+│   │   ├── items.py
+│   │   ├── middlewares.py
+│   │   ├── pipelines.py
+│   │   └── settings.py
+│   └── scrapy.cfg
+├── 实验报告-Scrapy版.md
+└── 实验核对.ipynb
